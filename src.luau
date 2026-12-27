@@ -43,4 +43,11 @@ function library:CreateWindow(options)
     Instance.new("UICorner",title).CornerRadius = UDim.new(0,20)
     title.Parent = main
 end
+function library:Unload()
+    if gethui() and gethui():FindFirstChild("HollowUI") then
+        gethui().HollowUI:Destroy()
+    elseif game:GetService("CoreGui") and game:GetService("CoreGui"):FindFirstChild("HollowUI") then
+        game:GetService("CoreGui").HollowUI:Destroy()
+    end
+end
 return library

@@ -1,2 +1,2 @@
-# Hollow-UI
+# Hollow UI
 A simple Roblox UI library
